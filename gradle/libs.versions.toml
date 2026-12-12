@@ -33,7 +33,7 @@ composeRuntimeLivedata = { module = "androidx.compose.runtime:runtime-livedata",
 landscapistGlide = { module = "com.github.skydoves:landscapist-glide", version.ref = "landscapist" }
 landscapistPalette = { module = "com.github.skydoves:landscapist-palette", version.ref = "landscapist" }
 landscapistPlaceholder = { module = "com.github.skydoves:landscapist-placeholder", version.ref = "landscapist" }
-composeConstraintLayout = "androidx.constraintlayout:constraintlayout-compose:1.0.1"
+composeConstraintLayout = "androidx.constraintlayout:constraintlayout-compose:1.1.2"
 composeAnimation = { module = "androidx.compose.animation:animation", version.ref = "compose" }
 coilCompose = { module = "io.coil-kt:coil-compose", version.ref = "coil" }
 
